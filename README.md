@@ -1,16 +1,22 @@
-## Hi there 👋
+# About Me
 
-<!--
-**dylandlsexton/dylandlsexton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring cybersecurity professional interested in information security, network security, vulnerability identification, and defensive security.
 
-Here are some ideas to get you started:
+I enjoy understanding how technology works, identifying potential weaknesses, and developing solutions to complex technical problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- Python Programming
+- Linux Fundamentals
+- Networking Fundamentals
+- Windows Fundamentals
+- Wireshark
+- Cybersecurity Fundamentals
+
+### Currently Developing
+- Python programming proficiency
+- Linux administration
+- Network security knowledge
+- Defensive and offensive security fundamentals
+
+### Career Goals
+My long-term goal is to become a well-rounded cybersecurity professional and eventually specialize in cybersecurity engineering, designing and implementing secure systems.
